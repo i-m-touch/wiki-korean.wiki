@@ -47,16 +47,16 @@
 
 열기(메모장과 같은 텍스트 편집기 사용):
 
-scripts\client\build\do_build_fob.sqf
+```scripts\client\build\do_build_fob.sqf```
 
 이 줄을 변경합니다(이 글을 작성할 때 8줄).
 
-_minsectordist = GRLIB_capture_size + GRLIB_fob_range;
+```_minsectordist = GRLIB_capture_size + GRLIB_fob_range;```
 
-에게:
+아래처럼:
 
-_minsectordist = X;
+```_minsectordist = X;```
 
-여기서 "X"는 섹터 마커로부터의 최소 거리입니다.
+여기서 "X"는 구역 마커로부터의 최소 거리입니다.
  
 
