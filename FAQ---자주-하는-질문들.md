@@ -44,5 +44,19 @@
 
 ### FOB를 섹터에 더 가깝게 구축하는 법
 경고: 이는 의도된 게임 플레이 방식이 아니기 때문에 버그가 발생하지 않는다는 보장은 없습니다.
+
+열기(메모장과 같은 텍스트 편집기 사용):
+
+scripts\client\build\do_build_fob.sqf
+
+이 줄을 변경합니다(이 글을 작성할 때 8줄).
+
+_minsectordist = GRLIB_capture_size + GRLIB_fob_range;
+
+에게:
+
+_minsectordist = X;
+
+여기서 "X"는 섹터 마커로부터의 최소 거리입니다.
  
 
