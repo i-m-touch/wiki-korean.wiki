@@ -1,6 +1,6 @@
 ## 개요
 * [건물들과 용도](https://github.com/i-m-touch/KP-liberation-wiki-korean/wiki/FAQ---자주-하는-질문들/#건물들과-용도)
-* [FOB를 섹터에 더 가깝게 구축하는 법]
+* [FOB를 섹터에 더 가깝게 구축하는 법](https://github.com/i-m-touch/wiki-korean/wiki/FAQ---자주-하는-질문들#fob를-섹터에-더-가깝게-구축하는-법)
 
 ### 건물들과 용도 (후방보급부대)
 건설메뉴에서 후방보급부대란에 관한 설명입니다.
