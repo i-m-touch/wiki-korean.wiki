@@ -1,1 +1,3 @@
-KP Liberation Wiki
+### KP Liberation 한국어 위키
+*
+*
