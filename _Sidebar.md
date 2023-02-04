@@ -4,7 +4,7 @@
 * 플레이어용
     * [개요](https://github.com/i-m-touch/wiki-korean/wiki/개요#개요)
     * [소개](https://github.com/i-m-touch/wiki-korean/wiki/소개#소개)
-    * [미션 시작]()
+    * [미션 시작](https://github.com/i-m-touch/wiki-korean/wiki/미션-시작#미션-시작)
     * [구역 유형]()
     * [자원]()
     * [생산]()
