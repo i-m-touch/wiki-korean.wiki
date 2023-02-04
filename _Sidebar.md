@@ -1,1 +1,1 @@
-ㅌㅍ
+KP Liberation Wiki
