@@ -85,7 +85,9 @@ https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-build-my-f
 * 인텔 포인트의 양
 * 통계 값
  <br> <br>
+
 **저장되지 않음:**
+
 * FOB 범위를 벗어난 차량 및 건물
 * 건설 목록에 없는 차량
 * 차량 화물/탄약/연료/손상 상태
