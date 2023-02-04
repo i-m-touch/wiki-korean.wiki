@@ -2,7 +2,11 @@
 * [건물들과 용도](https://github.com/i-m-touch/KP-liberation-wiki-korean/wiki/FAQ---자주-하는-질문들/#건물들과-용도)
 * [FOB를 섹터에 더 가깝게 구축하는 법](https://github.com/i-m-touch/wiki-korean/wiki/FAQ---자주-하는-질문들#fob를-섹터에-더-가깝게-구축하는-법)
 * [전체 zeus 활성화 방법](https://github.com/i-m-touch/wiki-korean/wiki/FAQ---자주-하는-질문들#전체-zeus-활성화-방법)
-* [자동 저장 되는 것과 아닌 것](https://github.com/i-m-touch/wiki-korean/wiki/FAQ---자주-하는-질문들#자동 저장 되는 것과 아닌 것)
+* [자동 저장 되는 것과 아닌 것](https://github.com/i-m-touch/wiki-korean/wiki/FAQ---자주-하는-질문들#자동-저장-되는-것과-아닌-것)
+
+
+
+
 ### 건물들과 용도 (후방보급부대)
 건설메뉴에서 후방보급부대란에 관한 설명입니다.
 
@@ -95,8 +99,6 @@ https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#how-can-i-build-my-f
 * 플레이어 위치/재고
 * 편집기에서 미리 배치된 개체 또는 건물
 * 물체 이동
-
-
 
 
  
