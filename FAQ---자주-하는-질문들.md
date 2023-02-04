@@ -1,3 +1,3 @@
 ## 개요
-* [건물들과 용도](https://github.com/KillahPotatoes/KP-Liberation/wiki/EN_FAQ#buildings-and-their-purposes)
+* [건물들과 용도](https://github.com/i-m-touch/KP-liberation-wiki-korean/wiki/FAQ---자주-하는-질문들/_edit#22)
 ### 22
